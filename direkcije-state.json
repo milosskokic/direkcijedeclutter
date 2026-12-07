@@ -1,6 +1,6 @@
 {
-  "poslednji_obradjen_ts": "1796333206.596079",
-  "poslednji_run": "2026-12-04T07:04:30Z",
+  "poslednji_obradjen_ts": "1796470756.999609",
+  "poslednji_run": "2026-12-07T07:04:30Z",
   "opste_napomene": [
     {
       "datum": "2026-10-19",
@@ -147,23 +147,19 @@
       "rok": "2026-12-15",
       "prvi_put_prijavljeno": null,
       "broj_prijava": 0,
-      "napomena": "AZURIRANO 25.11.: pregledan novi prozor (24.11. 09:04-12:46) - nema pomena Nera pitcha ni prezentacije. Rok (15.12.) jos uveliko daleko, nastavlja se samo tiho pracenje bez prijavljivanja u poruci. Gru je 20.11. u 16:06:33 najavio 'Preuzet pitch za Neru. oformio sam tim, zakazao sastanak sa klijentom... Prezentaciju saljemo do 15.12. da bismo prezentaciju organizovali u nedelji od 20.12.' Tim potvrdjen u threadu (Sonjino pitanje 'ko je na kraju tim', Gru odgovorio: Direkcija projekta - Gru, Menadzerka projekata - Angelina, Koordinacija projekata - Goca, Kreativa - Mimi, Dizajn - Igor i Tijana). Ovo je zadatak-tip stavka sa jasnim buduci rokom (15.12.) - po Koraku 4.C upisano u state radi pracenja kontinuiteta, ali se NE prijavljuje u Slack poruci dok rok ne prodje ili dok se ne pojavi signal da kasni. Plan za sledeci run: samo pratiti da li se pojavi ranija potvrda isporuke, problem/kasnjenje, ili pomen datuma - ne prijavljivati pre ~15-16.12. Kada rok dodje bez potvrde da je prezentacija poslata, prvi put prijaviti kao :large_yellow_circle: sa odgovarajucim brojem dana."
-    },
-    {
-      "ts": "1796330748.101999",
-      "tip": "pitanje",
-      "pitao": "U05Q6GC8A4B",
-      "ceka_odgovor_od": [
-        "U1T2LF7GD"
-      ],
-      "sazetak": "Aleksandar pitao Milosa i janqla kakvi su im utisci sa konferencije; janql odgovorio (saljivo, sa slikom), Milos jos nije rekao nista.",
-      "rok": null,
-      "prvi_put_prijavljeno": "2026-12-04",
-      "broj_prijava": 1,
-      "napomena": "Prijavljeno prvi put 04.12. sa 'visi 1 dan'. Originalno pitanje Aleksandra (03.12. 21:45:48) bilo je upuceno i Milosu i janqlu zajedno; janql je odgovorio istog vecera (22:25-22:26, niz poruka '#JBT'/'Just Bosnian Things'/'Ovo je moj utisak.'+slika) pa je njegova obaveza smatrana izvrsenom i izbacena iz ceka_odgovor_od. Milos nije dao nikakav odgovor (ni tekst ni reakciju) do kraja procitanog prozora (03.12. 22:26:46, poslednja poruka u kanalu). Plan za sledeci run (ponedeljak 07.12., jer je vikend 05-06.12.): prvo proveriti da li je Milos odgovorio bilo gde (kanal ili thread) preko vikenda ili ponedeljak ujutru pre citanja - treba sadrzajan komentar o konferenciji, ne samo emoji/reakcija, da bi se stavka zatvorila (nema 'ceka_odgovor_od' osobe koja bi mogla dati eksplicitno da/ne jer je ovo tip 'pitanje', ne 'odluka', pa je dovoljan sustinski odgovor). Ako ni do ponedeljka nema odgovora, drugi put prijaviti 'visi 2 dana' (racunato bez vikenda: petak->ponedeljak)."
+      "napomena": "AZURIRANO 07.12.: pregledan novi prozor (04.12. 07:04-05.12. 11:39, Fri popodne A1 ritejner novosti + vikend festival-banter) - nema pomena Nera pitcha ni prezentacije. Rok (15.12.) i dalje dovoljno daleko, nastavlja se tiho pracenje bez prijavljivanja u poruci. Plan za sledeci run: nastaviti tiho pracenje, ne prijavljivati pre ~15-16.12. Kada rok dodje bez potvrde da je prezentacija poslata, prvi put prijaviti kao :large_yellow_circle:."
     }
   ],
   "zatvorene_stavke": [
+    {
+      "ts": "1796330748.101999",
+      "sazetak": "Aleksandar pitao Milosa i janqla kakvi su im utisci sa konferencije; janql odgovorio odmah (saljivo, sa slikom), Milos jos nije bio odgovorio u trenutku prethodnog runa.",
+      "vlasnici": [
+        "U1T2LF7GD"
+      ],
+      "datum_zatvaranja": "2026-12-07",
+      "kako": "Milos je 04.12. u 08:45:58 i 08:46:30, svega ~41-42 minuta posle bot-ove jutarnje objave od istog dana koja ga je prvi put oznacila kao dugujuceg odgovor ('visi 1 dan'), napisao u glavnom kanalu (nova poruka, ne thread): 'Jako cudno. Mi smo bili dobri, ja mislim. Takodje smo bili pola konferencije. Imali smo dva predavanja, razgovor i panel.' pa odmah zatim 'Tema je AI, ljudi su mnogo zainteresovani ali ne znaju mnogo i onda im je ovo sto mi radimo napredno.' (ova druga poruka dobila 3 og-checkmark reakcije). Ovo je sadrzajan, konkretan komentar o konferenciji (performansu, formatu ucesca, i zasto je publika reagovala kako jeste) - zadovoljava kriterijum za tip 'pitanje' (sustinski odgovor, ne samo emoji). Zatvoreno posle 1 formalnog prijavljivanja (04.12.). Dodata :white_check_mark: reakcija na originalnu Aleksandrovu poruku (ts 1796330748.101999)."
+    },
     {
       "ts": "1796049038.278719",
       "sazetak": "Milos trazio da janql odluci sa njim koliko firmi/ljudi dobija NG poklone, da bi trimovali spisak.",
