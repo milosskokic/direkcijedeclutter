@@ -1,6 +1,6 @@
 {
-  "poslednji_obradjen_ts": "1796470756.999609",
-  "poslednji_run": "2026-12-07T07:04:30Z",
+  "poslednji_obradjen_ts": "1796664446.075839",
+  "poslednji_run": "2026-12-08T07:04:14Z",
   "opste_napomene": [
     {
       "datum": "2026-10-19",
@@ -147,7 +147,18 @@
       "rok": "2026-12-15",
       "prvi_put_prijavljeno": null,
       "broj_prijava": 0,
-      "napomena": "AZURIRANO 07.12.: pregledan novi prozor (04.12. 07:04-05.12. 11:39, Fri popodne A1 ritejner novosti + vikend festival-banter) - nema pomena Nera pitcha ni prezentacije. Rok (15.12.) i dalje dovoljno daleko, nastavlja se tiho pracenje bez prijavljivanja u poruci. Plan za sledeci run: nastaviti tiho pracenje, ne prijavljivati pre ~15-16.12. Kada rok dodje bez potvrde da je prezentacija poslata, prvi put prijaviti kao :large_yellow_circle:."
+      "napomena": "AZURIRANO 08.12.: pregledan novi prozor (07.12. 08:04-07.12. 18:27, radni ponedeljak + sala o Sonjinom odlasku iz Nutrina) - nema pomena Nera pitcha ni prezentacije. Rok (15.12.) i dalje dovoljno daleko, nastavlja se tiho pracenje bez prijavljivanja u poruci. Plan za sledeci run: nastaviti tiho pracenje, ne prijavljivati pre ~15-16.12. Kada rok dodje bez potvrde da je prezentacija poslata, prvi put prijaviti kao :large_yellow_circle:."
+    },
+    {
+      "ts": "1796634718.992469",
+      "tip": "odluka",
+      "pitao": "U6USJ8LCD",
+      "ceka_odgovor_od": [],
+      "sazetak": "Milja pitala da li tim da uradi mali resync u svetlu novih info za SWP i AVS.",
+      "rok": null,
+      "prvi_put_prijavljeno": "2026-12-08",
+      "broj_prijava": 1,
+      "napomena": "Prvi put videno 07.12. u 10:11:58 (Milja, nova poruka u kanalu, bez taga konkretne osobe). Nema thread odgovora (provereno - prazan thread) niti reakcija na originalnu poruku. Nema pomena 'resync'/SWP/AVS u ostatku procitanog prozora (do 07.12. 18:27). Vlasnik nepoznat iz istorije - ni SWP ni AVS nemaju jasnog jedinog 'odgovornog' u dosadasnjim napomenama (SWP se ranije pominjao uz janqla i Sonju/Damjana, AVS uz Marijanu/janqla), pa je prijavljeno kao 'Nema vlasnika - ko preuzima?'. Prvi put formalno prijavljeno danas (08.12.) 'visi 1 dan'. Plan za sledeci run: proveriti da li je neko odgovorio (da/ne na resync, ili bar preuzeo pitanje) direktno u kanalu ili u threadu originalne poruke; ako se u buducnosti pojavi da je konkretna osoba (npr. janql ili Sonja) prirodni vlasnik ove teme, azurirati ceka_odgovor_od."
     }
   ],
   "zatvorene_stavke": [
