@@ -1,6 +1,6 @@
 {
-  "poslednji_obradjen_ts": "1796738120.898999",
-  "poslednji_run": "2026-12-09T07:10:00Z",
+  "poslednji_obradjen_ts": "1796828524.994769",
+  "poslednji_run": "2026-12-10T07:02:36Z",
   "opste_napomene": [
     {
       "datum": "2026-10-19",
@@ -151,7 +151,7 @@
       "rok": "2026-12-15",
       "prvi_put_prijavljeno": null,
       "broj_prijava": 0,
-      "napomena": "AZURIRANO 09.12.: pregledan novi prozor (08.12. 08:04-08.12. 14:55 CET - radni utorak sa rucakom u 13h, Miljinom PPTX prezentacijom 'Od zapazanja do strategije' - otvorena i zatvorena u istom prozoru citanja, janql dao komentar o distinkciji kreativna/marketing/digitalna strategija 14:52, Milja prihvatila 14:54 'hocu, hvala na kom' - nije upisano kao stavka jer se otvorilo i zatvorilo u istom prozoru - i popodnevnim razgovorom o finansijskom planu/targetima za 2027 koji je zatvorio resync stavku SWP/AVS) - NEMA pomena Nera pitcha ni prezentacije. Rok (15.12.) i dalje dovoljno daleko, nastavlja se tiho pracenje bez prijavljivanja u poruci. Plan za sledeci run: nastaviti tiho pracenje, ne prijavljivati pre ~15-16.12. Kada rok dodje bez potvrde da je prezentacija poslata, prvi put prijaviti kao :large_yellow_circle:."
+      "napomena": "AZURIRANO 10.12.: Pregledan novi prozor (08.12. 13:55:20 UTC do 09.12. 16:02:04 CET), ukljucujuci bot-ovu sopstvenu 'Cisto jutro' objavu od 09.12. 08:05:43 CET (ispravno preskocena kao bot-poruka). Sadrzaj prozora: (1) Jutarnja diskusija 09.12. o stomacnim tegobama (Milos pitao da li je jos neko imao problem, janql i Sonja odgovorili da su bili ok, Milos zakljucio 'onda nije to') - otvoreno i zatvoreno u istom prozoru, nije upisano kao stavka; (2) Milosova najava da je A1 ritejner sluzbeno povecan na 6.45FTE / preko 14.000EUR (10:33, catattack x5 reakcija) - cisto FYI/slavlje, bez pitanja; (3) Duza diskusija (12:27-13:01) o Dzonijevom prekovremenom radu (20+ dana) na A1 snimanjima vikendom - Milos i janql raspravljali uzroke i resenje (bonus za Dzonija ovaj half), janql zakljucio 'nemamo problem za sad' - diskusija se sama zatvorila u istom prozoru bez otvorenog pitanja ka nekome, nije upisano kao stavka; (4) Tijina FYI vest da je histopatoloski nalaz dobar ('nista nisu nasli') - cestitke, bez akcije; (5) Tijina kratka poruka 'Poslacu nesto u kaancccc' (14:00) - previse neodredjena (ne precizira sta ni kad) da bi bila stavka tipa zadatak, tretirano kao casual najava a ne konkretno obecanje - vredi proveriti sledeci put da li se pojavi konkretnije; (6) Miljino pitanje 'da li sutra imamo direkcije' (15:54) - janql odgovorio 'imamo, a eto i teme' (15:59) - ODGOVORENO u istom prozoru; nastavak je bio cisto saljiv nagadjanje o 'temi' sastanka (BP prezentacija preko Claude / 'kako je raditi sa Klodom/Mikijem') bez konkretnog sadrzaja, offtopic humor, nije upisano. NEMA nijednog pomena Nera pitch prezentacije ili tima u celom prozoru (potvrdjeno i threadom originalne poruke - samo stare 3 replike od 20.11., nema novih). Rok (15.12., utorak) je sada za 5 kalendarskih dana - i dalje dovoljno daleko, nastavlja se tiho pracenje. broj_prijava ostaje 0 jer stavka jos nije formalno prijavljena u poruci (po Koraku 4.C - buduci rok), iako je formalno u state-u od 20.11. Plan za sledeci run (11.12., petak): nastaviti tiho pracenje bez prijavljivanja u poruci; prvi put prijaviti kao :large_yellow_circle: tek kad rok (15.12.) prodje bez potvrde da je prezentacija poslata, ili ranije ako neko iz tima (Gru/Angelina/Mimi/Igor/Tijana) eksplicitno najavi da je vec poslata ili odlozena."
     }
   ],
   "zatvorene_stavke": [
