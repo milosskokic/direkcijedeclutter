@@ -1,7 +1,11 @@
 {
-  "poslednji_obradjen_ts": "1796892041.012349",
-  "poslednji_run": "2026-12-11T07:02:35Z",
+  "poslednji_obradjen_ts": "1797190218.849939",
+  "poslednji_run": "2026-12-14T07:04:36Z",
   "opste_napomene": [
+    {
+      "datum": "2026-12-14",
+      "napomena": "Pregledano 10.12. 09:40:41 CET (odmah posle prethodno obradjenog ts) do 13.12. 20:30:18 CET - ukljucujuci bot-ovu sopstvenu 'Otvorene stavke' objavu od 11.12. 08:04:05 (ispravno prepoznatu i preskocenu kao vlastitu poruku). JEDNA stavka zatvorena: 'Mikija' pitanje (Milos skipovao direkcije 10.12, trazio da mu neko prenese sta se pricalo) - sam Milos (pitalac) je 11.12. u 11:24:49 napisao u kanalu 'ne morate mi javljati za mikija sad kad su usle egipatske pare' (2x rolling_on_the_floor_laughing), sto je protumaceno kao eksplicitno povlacenje/bespredmetnost zahteva, analogno ranijim precedentima samostalnog otkazivanja sopstvenog pitanja. Thread originalne poruke ponovo proveren - prazan, bez uticaja na odluku. NOVA STAVKA RAZMOTRENA ALI NE PRIJAVLJENA: Milos je 11.12. u 20:33:53 pitao 'Treba li nam monitora? Milos zatvara office.' - dobio je samo reakciju x (1), bez teksta i bez thread odgovora. Procenjeno da je :x: reakcija na ovakvo direktno da/ne logisticko pitanje dovoljno jasan 'ne' odgovor (uobicajena Slack konvencija) da se pitanje smatra razjasnjenim/bespredmetnim - NIJE upisano u otvorene_stavke niti u zatvorene_stavke (nikad nije ni formalno otvoreno/prijavljeno, zatvorilo se u istom prozoru citanja, konzistentno sa ranijim pravilom za teme koje se otvore i zatvore unutar istog citanja). RIZIK (nizak): ako se monitor pitanje ponovo pojavi kao nerazjasnjeno (npr. neko kasnije pita gde je monitor ili da li je neko uzeo), razmotriti da li je ovo zatvaranje bilo preuranjeno - u tom slucaju otvoriti kao potpuno novu stavku. Ostale nove poruke (Aleksandrov screenshot sa joy reakcijama 11.12, Miljine 4 poruke 13.12. uvece o AI-generisanim RIK politickim spotovima za predstojecu registraciju u biracki spisak) su cisto offtopic/FYI deljenje sadrzaja bez ikakvog pitanja ili trazenja saglasnosti - nisu upisane. Jedina preostala otvorena stavka (Nera pitch prezentacija, rok 15.12.) ostaje u tihom pracenju jer rok jos nije stigao (sutra je) - videti njenu napomenu za detalje. Rezultat: posle zatvaranja Mikija stavke, NEMA nijedne otvorene stavke za prijavu - poslata 'Cisto jutro' poruka (ovo je bio PRVI 'Cisto jutro' run otkad je 16.11. poslat poslednji takav)."
+    },
     {
       "datum": "2026-10-19",
       "napomena": "16.10. ujutru (odmah posle jutarnje objave) je u kanalu izbila kratka diskusija o korisnosti ovog bota: Sonja (09:07) se zalila da je pitanje o X10/UEPS pogresno dodeljeno njoj ('ovo je neki bag... sve je pogresno razumeo'), janql (09:11) je napisao 'Meni je ovo sa Claude rimajnderom bio zabavan eksperiment, ali nije korisno', Milos je pitao 'da ga gasim? izjasnite se' (09:18), a Tija je (10:12) odgovorila da joj je korisno kao ideja ali da ne zna da li moze da ne 'baguje ovoliko' i da vidi da 'trigeruje' ljude. Niko nije dao finalnu odluku. NAMERNO nisam ovo upisao kao formalnu otvorenu stavku. Vazno: ako se u buducim porukama pojavi eksplicitna odluka da se bot gasi ili pauzira, to NIJE nesto sto bot moze sam da izvrsi preko ovog state fajla - to zahteva akciju van Sleka (deaktiviranje rutine), pa to treba jasno preneti covekU koji nadgleda ovaj run."
@@ -151,21 +155,17 @@
       "rok": "2026-12-15",
       "prvi_put_prijavljeno": null,
       "broj_prijava": 0,
-      "napomena": "AZURIRANO 11.12.: Pregledan novi prozor (09.12. 16:02:04 CET do 10.12. 09:40:41 CET), bot-ova sopstvena 'Cisto jutro' objava od 10.12. 08:04:30 CET ispravno preskocena. Sadrzaj prozora: Milos (10.12. 08:42:43) najavio da skipuje direkcije tog dana i trazio da mu neko javi sta se pricalo o 'Mikiju' (ovo je upisano kao NOVA stavka, vidi dole); ostatak su offtopic/FYI poruke (Instagram video od Milje, Milosevo 'Looom') bez ikakve akcije. NEMA nijednog pomena Nera pitch prezentacije, tima ili klijenta u celom prozoru (thread originalne poruke ponovo proveren - i dalje samo stare 3 replike od 20.11.). Rok (15.12., utorak) je sada za 4 kalendarska dana - i dalje dovoljno daleko, nastavlja se tiho pracenje bez prijavljivanja u poruci. broj_prijava ostaje 0 (Korak 4.C - buduci rok). Plan za sledeci run (14.12. ili sledeci radni dan pre 15.12.): nastaviti tiho pracenje; prvi put prijaviti kao :large_yellow_circle: tek kad rok (15.12.) prodje bez potvrde da je prezentacija poslata, ili ranije ako neko iz tima (Gru/Angelina/Mimi/Igor/Tijana) eksplicitno najavi da je vec poslata ili odlozena."
-    },
-    {
-      "ts": "1796888563.438499",
-      "tip": "zadatak",
-      "pitao": "U1T2LF7GD",
-      "ceka_odgovor_od": [],
-      "sazetak": "Milos preskocio direkcije 10.12. i trazio da mu neko ukratko prenese sta se pricalo o 'Mikiju' (BP prezentacija preko Claude-a).",
-      "rok": null,
-      "prvi_put_prijavljeno": "2026-12-11",
-      "broj_prijava": 1,
-      "napomena": "Milos (10.12. 08:42:43) napisao 'Ljudi, ja bih ipak skipovao danasnje direkcije... Rokajte bez mene, javnite kratko sta ste pricali o Mikiju.' Niko nije odgovorio do jutra 11.12. (poruka ima samo broccoli(4) reakciju, bez thread replyja, bez naknadne poruke sa rekapitulacijom). Ceka_odgovor_od ostavljen prazan jer je poruka upucena kolektivno ('Ljudi') bez eksplicitnog tagovanja ili imenovanja - nije jasno ko je tacno prisustvovao tim direkcijama 10.12. da bi mogao da prenese. Prvi put prijavljeno danas (11.12.) kao :grey_question: 'Nema vlasnika - ko preuzima?', 'visi 1 dan'. Plan za sledeci run: proveriti da li je neko (bilo ko) u kanalu ukratko prepricao diskusiju o Mikiju/BP prezentaciji Claude-om - ako da, zatvoriti uz citat; ako se u medjuvremenu pojavi ime konkretne osobe koja je vodila taj deo direkcija, dodati je u ceka_odgovor_od umesto prazne liste."
+      "napomena": "AZURIRANO 14.12.: Pregledan novi prozor (10.12. 09:40:41 CET do 13.12. 20:30:18 CET), bot-ova sopstvena 'Otvorene stavke' objava od 11.12. 08:04:05 CET ispravno preskocena. Thread originalne poruke (Gru, 20.11.) ponovo procitan - i dalje samo iste 3 stare replike od 20.11. (tim definisan: Direkcija projekta Gru, Menadzerka projekata Angelina, Koordinacija Goca, Kreativa Mimi, Dizajn Igor i Tijana). NEMA nijednog novog pomena Nera pitcha, prezentacije ili klijenta u celom prozoru 10.-13.12. Rok (15.12., utorak) je SUTRA - jos uvek u buducnosti, nastavlja se tiho pracenje bez prijavljivanja u poruci (Korak 4.C). broj_prijava ostaje 0. Plan za sledeci run (15.12. ili prvi sledeci run posle toga): rok istice sutra - ako do tad niko ne javi da je prezentacija poslata, PRVI PUT prijaviti kao :large_yellow_circle: ('rok prosao ili je danas'); ako neko iz tima (Gru/Angelina/Mimi/Igor/Tijana) eksplicitno javi da je poslata ili odlozena pre toga, zatvoriti uz citat."
     }
   ],
   "zatvorene_stavke": [
+    {
+      "ts": "1796888563.438499",
+      "sazetak": "Milos preskocio direkcije 10.12. i trazio da mu neko ukratko prenese sta se pricalo o 'Mikiju' (BP prezentacija preko Claude-a).",
+      "vlasnici": [],
+      "datum_zatvaranja": "2026-12-14",
+      "kako": "Milos (pitalac, originalni vlasnik zahteva) je sam 11.12. u 11:24:49 CET napisao u glavnom kanalu (nova poruka, ne thread - thread originalne poruke je ponovo procitan i i dalje je prazan): 'ne morate mi javljati za mikija sad kad su usle egipatske pare' (sa 2x rolling_on_the_floor_laughing reakcijom). Eksplicitna izjava samog pitaoca da odgovor vise nije potreban/relevantan - analogno precedentima samostalnog povlacenja sopstvenog pitanja (npr. Tijino 'Skini temu bolesti, moje pitanje vise nije relevantno' 04.11., ili Milosevo 'X10 prijava na UEPS nije vise tema' 20.10.). Zatvoreno kao povuceno/bespredmetno (niko nikad nije stvarno ispricao sta se pricalo o Mikiju, ali pitalac vise ne trazi odgovor). Zatvoreno posle 1 formalnog prijavljivanja (11.12.)."
+    },
     {
       "ts": "1796330748.101999",
       "sazetak": "Aleksandar pitao Milosa i janqla kakvi su im utisci sa konferencije; janql odgovorio odmah (saljivo, sa slikom), Milos jos nije bio odgovorio u trenutku prethodnog runa.",
