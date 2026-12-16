@@ -1,6 +1,6 @@
 {
-  "poslednji_obradjen_ts": "1797267346.025549",
-  "poslednji_run": "2026-12-15T07:06:00Z",
+  "poslednji_obradjen_ts": "1797367174.769149",
+  "poslednji_run": "2026-12-16T07:02:30Z",
   "opste_napomene": [
     {
       "datum": "2026-12-14",
@@ -158,8 +158,8 @@
       "sazetak": "Tim salje prezentaciju za Nera pitch najkasnije do 15.12., da bi se prezentacija organizovala u nedelji od 20.12.",
       "rok": "2026-12-15",
       "prvi_put_prijavljeno": "2026-12-15",
-      "broj_prijava": 1,
-      "napomena": "AZURIRANO 15.12.: Rok (15.12.) je stigao. Pregledan prozor 13.12. 20:30:18 CET do 14.12. 17:55:46 CET (ceo 14.12., ukljucujuci popodnevnu diskusiju o A1 day-off/overtime politici i Sonjin SWP/AVS sync dogovor) - NEMA nijednog pomena Nera pitcha, prezentacije ili klijenta. Thread originalne poruke nije ponovo citan ovog runa (nije bilo potrebe, nema novih pomena koji bi upucivali na aktivnost tamo). Prvi put formalno prijavljeno danas sa :large_yellow_circle: ('rok danas - visi 1 dan'), vlasnik/ceka_odgovor_od ostaje Gru (originalni autor zahteva i vlasnik tima, 20.11.). Plan za sledeci run (16.12., sreda): proveriti da li je prezentacija poslata ili je tim javio kasnjenje/odlaganje (bilo u kanalu bilo u threadu originalne Gruove poruke) - ako da, zatvoriti uz citat; ako ne, drugi put prijaviti 'visi 2 dana'."
+      "broj_prijava": 2,
+      "napomena": "AZURIRANO 16.12.: Pregledan ceo prozor 15.12. 08:09-21:39 (cela Milosova objava od jutros plus sav dnevni saobracaj: desk-swap/Zlatna Ziska brainstorm, rucak u Sovinjonu, scenario-knjizica gift ideja, Miljino pitanje o cetvrtku, janqlovo pitanje o placenom Slacku, IAA diskusija, Barica/NG proslava diskusija uvece) - NIGDE ni pomena 'Nera', pitch-a ili prezentacije, ni u glavnom kanalu ni u threadu originalne Gruove poruke (ponovo procitan, i dalje samo stare 3 replike od 20.11. o sastavu tima). Drugi put prijavljeno danas, 'visi 2 dana' (rok 15.12. je proslao). Plan za sledeci run (17.12., cetvrtak): proveriti da li je Gru potvrdio slanje prezentacije bilo gde (kanal ili thread) - ako da zatvoriti uz citat, ako ne treci put prijaviti 'visi 3 dana'."
     },
     {
       "ts": "1797265631.701829",
@@ -171,8 +171,41 @@
       "sazetak": "Sonja predlaže da se ona, janql i Miloš usklade sreda ujutru oko SWP/AVS pregovora; janql potvrdio, Miloš još nije.",
       "rok": null,
       "prvi_put_prijavljeno": "2026-12-15",
+      "broj_prijava": 2,
+      "napomena": "AZURIRANO 16.12. (danas je bas predlozena sreda): Pregledan ceo prozor 15.12. 08:09-21:39. Jedina poruka blisko vezana je Sonjina 08:09:29 ('vec sam pomerila mr'), svega 2 minuta posle bot-ove jutarnje objave - NEJASNO da li se 'mr' odnosi na ovaj SWP/AVS sastanak sa Goranom ili na nesto drugo (npr. 'Zahtev rukovodstvu' dokument, terminologija koriscena u ranijim stavkama za sasvim drugi kontekst), i poruka ne pominje Milosa niti sredu eksplicitno - NIJE koriscena kao osnova za zatvaranje jer ne sadrzi Milosevo eksplicitno da/ne (strogo pravilo za tip 'odluka'). Milos je tokom dana napisao samo 'ok' (11:40:39, kontekst rucka) i 'deluje da ne' (14:02:29, kontekst nejasan - mogao bi se odnositi na janqlovo pitanje o placenom Slacku ili na Miljino pitanje o cetvrtku, vremenski je blizi tim temama nego SWP/AVS sastanku koji je tek danas ujutru) - nijedna od ove dve Milosove poruke eksplicitno ne pominje SWP, AVS, Sonju ili sredu/danas, pa NIJE tretirano kao odgovor na ovu stavku. Drugi put prijavljeno danas 'visi 2 dana', formulacija azurirana sa 'sreda ujutru' na 'danas ujutru' jer je dan predloga vec stigao. Plan za sledeci run (17.12.): proveriti da li se sastanak danas (16.12.) odrzao i da li je neko preneo ishod (sto bi funkcionalno zatvorilo pitanje), ili da li je Milos negde eksplicitno potvrdio/odbio termin - ako da zatvoriti, ako ne treci put prijaviti 'visi 3 dana'."
+    },
+    {
+      "ts": "1797333602.416219",
+      "tip": "pitanje",
+      "pitao": "U6USJ8LCD",
+      "ceka_odgovor_od": [],
+      "sazetak": "Milja pita da li moze u cetvrtak da prezentuje skracenu verziju 'Kreativa BP', treba joj do pola sata.",
+      "rok": "2026-12-17",
+      "prvi_put_prijavljeno": "2026-12-16",
       "broj_prijava": 1,
-      "napomena": "Sonja je 14.12. u 17:25:28 predlozila da se ona, janql i Milos usklade 'sutra' (15.12.) oko SWP/AVS pregovora (vec sredila dokument za pregovore sa Goranom, ali bez novih informacija), direktno tagovala janqla i Milosa ('može?', 1 og-checkmark reakcija na originalnu poruku, poreklo reakcije nepoznato). U 17:27:11 je sama promenila predlog na 'sreda ujutru' jer je Goranov kalendar pun. janql je u 17:53:46 (heavy_check_mark reakcija na njegovu poruku) odgovorio 'Bolje sreda ujutro, video sam se i ja sa Damirom, imam jos par stvari da vam prenesem isto sve dobre' - protumaceno kao njegova eksplicitna saglasnost na sredu ujutru. Milos NIJE odgovorio nista do kraja procitanog prozora (17:55:46 CET, posle toga samo Aleksandrove sale bez veze sa temom) - ni u glavnom kanalu ni u bilo kom threadu. Po strogom pravilu za tip 'odluka' (eksplicitno da/ne od bar jednog iz ceka_odgovor_od nije dovoljno kad ima vise imenovanih - ovde treba i Milosevo, ne samo janqlovo), ceka_odgovor_od suzen na [Milos] jer je janql vec dao svoje. Prijavljeno prvi put danas 'visi 1 dan'. Plan za sledeci run (16.12., sreda - bas dan predlozenog sastanka): proveriti da li je Milos potvrdio sredu ujutru (ili alternativu) bilo gde, ili da li je sam sastanak odrzan i neko prenese ishod (sto bi funkcionalno zatvorilo pitanje analogno ranijim precedentima tipa 'resync SWP/AVS' 09.12.) - ako da zatvoriti uz citat, ako ne drugi put prijaviti 'visi 2 dana'."
+      "napomena": "NOVA STAVKA. Milja je 15.12. u 12:20:02-12:20:20 napisala niz od 4 kratke poruke u glavnom kanalu: 'mogu li u cetvrtak da prezentujem' / 'Kreativa bp' / 'skracena verzija' / 'do pola sata ce mi trebati' - direktno pitanje bez odgovora (kriterijum A), bez tagovanja, bez reakcija, bez thread-a (provereno - nema thread indikatora). Niko u ostatku dana (do 21:39) nije odgovorio da ili ne, niti je bilo kakav pomen 'Kreativa BP' prezentacije kasnije u danu. Moguce (ali neizvesno) da Milosevo 'deluje da ne' od 14:02:29 odgovara na ovo pitanje (vremenski najblizi kandidat, ~1h42min kasnije, i Milos je prirodan adresat jer je direktor) - NIJE koriscen kao zatvaranje jer je previse neizvesno na sta se tacno odnosi (moglo bi biti i o janqlovom Slack pitanju). ceka_odgovor_od ostavljen prazan jer niko nije eksplicitno tagovan niti imenovan kao vlasnik odluke o rasporedu cetvrtka. Rok (cetvrtak, 17.12.) je sutra - ako do tada niko ne odgovori, pitanju ce isteci smisao, pa je VAZNO da sledeci run (17.12. ujutru) proveri hitno da li je neko odgovorio preko noci/jutra. Prijavljeno prvi put danas 'visi 1 dan'. Plan za sledeci run: ako je odgovoreno (da ili ne) zatvoriti uz citat; ako rok (17.12.) prodje bez odgovora, tretirati kao bespredmetno/napusteno ako prezentacija ne bude ni spomenuta niti odrzana."
+    },
+    {
+      "ts": "1797334720.714539",
+      "tip": "odluka",
+      "pitao": "U1T2FE5CY",
+      "ceka_odgovor_od": [],
+      "sazetak": "Janql predlaze da se otkaze placeni Slack (ostaje samo MOZAK/Claude); pita da li ima jos neke potrebne funkcionalnosti.",
+      "rok": null,
+      "prvi_put_prijavljeno": "2026-12-16",
+      "broj_prijava": 1,
+      "napomena": "NOVA STAVKA. janql je 15.12. u 12:38:40 napisao u glavnom kanalu: 'Otkazali bismo placeni Slack. Najveci benefit je bio Miljan, a deluje da je ljudima prirodnije da pristupaju Mozgu kroz Claude. Jedina stvar koju ja vidim da bismo izgubili je arhiva starih poruka... Da li ima drugih funkcionalnosti koje nam trebaju?' - najava/predlog vazne, firmu-sirom odluke (otkazivanje placene Slack pretplate) uz eksplicitan poziv na input pre finalizacije (kriterijum B). Jedini mogaci odgovor u prozoru je Milosevo 'deluje da ne' (14:02:29, 84 minuta kasnije) - vremenski najblizi kandidat, ali poruka ne taguje janqla niti eksplicitno pominje Slack/funkcionalnosti, pa postoji realna sansa da se odnosi na nesto drugo (Miljino pitanje o cetvrtku je takodje kandidat). Odluceno da se stavka ipak prijavi (umesto da se tiho tretira kao odgovorena) jer je u pitanju trajna odluka sa troskovnim uticajem na celu firmu, i 'deluje da ne' je previse nejasno da bi se sa sigurnoscu koristilo za zatvaranje. Niko nije dao jasno 'da, otkazujemo' niti 'ne, treba nam jos X'. ceka_odgovor_od prazan jer janql nije nikog konkretno tagovao. Prijavljeno prvi put danas 'visi 1 dan'. Plan za sledeci run: proveriti da li je neko dao jasan odgovor - ako da zatvoriti uz citat; ako opet samo tisina, drugi put prijaviti 'visi 2 dana' i razmotriti da li Milosevo 'deluje da ne' ipak dovoljno kontekstualno pristaje uz ovu temu."
+    },
+    {
+      "ts": "1797365775.188979",
+      "tip": "odluka",
+      "pitao": "U1T2FE5CY",
+      "ceka_odgovor_od": [],
+      "sazetak": "Janql pita da li otkazati NG proslavu i preusmeriti novac u donaciju zbog Barica; Sonja i Milja dale misljenja, nema finalne odluke.",
+      "rok": null,
+      "prvi_put_prijavljeno": "2026-12-16",
+      "broj_prijava": 1,
+      "napomena": "NOVA STAVKA, osetljiva tema. janql je 15.12. u 21:16:15 napisao: 'Pita me zena jesmo otkazali proslavu zbog Barica i da preusmerimo za donaciju. Nije mi palo na pamet... Thoughts?' Gru (21:30:28) se nadovezao da mu je i njemu to palo na pamet ali da niko nista ne pominje. Sonja (21:33:49) dala dug, razradjen odgovor BEZ definitivnog stava - naveda da su vec uplatili BRC-u ceo iznos (nesigurna koliko bi se povratilo), da je deo NG budzeta vec dat u humanitarne svrhe (nagrade kod Zvuci Srca), da se ljudi raduju proslavi, i predlozila mogaci kompromis (kutija za donacije na proslavi, po uzoru na UEPS). janql (21:34:34) zahvalio Sonji i rekao 'smislicemo onda nesto drugo' - NIJE eksplicitna odluka, vise zvuci kao odlaganje. Milja se potom (21:38:56-21:39:34) ukljucila sa jakim stavom PROTIV otkazivanja (performativno, dogadjaj nije van-ziska, 2k evra nece nista promeniti, ne kaciti kontent na internet) - ali ni ona ne donosi finalnu odluku u ime tima. Prozor se zavrsio bez zakljucka (poslednja poruka 21:39:34). NG proslava je ranije (19-20.11. zapis) zakazana za 25.12. kod BRC-a - odluka treba pre tog datuma ali nije hitno jos (10-ak dana vremena). ceka_odgovor_od prazan - niko nije eksplicitno tagovan kao finalni donosilac odluke (kolektivna, osetljiva odluka direkcije). Prijavljeno prvi put danas 'visi 1 dan'. Plan za sledeci run: proveriti da li je diskusija nastavljena do konkretnog da/ne - ako da zatvoriti uz citat; ako ne, drugi put prijaviti 'visi 2 dana' i pratiti priblizavanje 25.12. roka bez odluke."
     }
   ],
   "zatvorene_stavke": [
